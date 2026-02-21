@@ -1,0 +1,35 @@
+[gd_resource type="SpriteFrames" load_steps=6 format=3 uid="uid://chtmjh1u1dck2"]
+
+[ext_resource type="Texture2D" uid="uid://da4gc3na0dus5" path="res://assets/left_flipper.png" id="1_ct12v"]
+[ext_resource type="Texture2D" uid="uid://bidj3q4dnh1te" path="res://assets/left_flipper1.png" id="2_ktqqv"]
+[ext_resource type="Texture2D" uid="uid://dhniqr3ddqt1g" path="res://assets/left_flipper2.png" id="3_7aqb0"]
+[ext_resource type="Texture2D" uid="uid://gy4a6gliw7cn" path="res://assets/left_flipper3.png" id="4_60f81"]
+[ext_resource type="Texture2D" uid="uid://3sswlmybfqmi" path="res://assets/left_flipper4.png" id="5_0d0nx"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ct12v")
+}],
+"loop": false,
+"name": &"flip_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.5,
+"texture": ExtResource("2_ktqqv")
+}, {
+"duration": 0.25,
+"texture": ExtResource("3_7aqb0")
+}, {
+"duration": 0.25,
+"texture": ExtResource("4_60f81")
+}, {
+"duration": 0.5,
+"texture": ExtResource("5_0d0nx")
+}],
+"loop": false,
+"name": &"flip_up",
+"speed": 5.0
+}]
